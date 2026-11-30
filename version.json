@@ -13,14 +13,15 @@
     "Cuentas es la primera pestaña y las notificaciones borradas ya no vuelven a aparecer"
   ],
   "web": {
-    "version": "1.5.3",
-    "checksum": "92989820461dbf6b34c270b5755359f1bd551582df7464e763a2733eef3e4eb1",
+    "version": "1.5.4",
+    "checksum": "89115498a9040f0a7f19ab7631a96b471e18fe1d459416e93ebea7e17cac6a39",
     "minNativo": 6,
-    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.5.3/web-1.5.3.zip",
+    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.5.4/web-1.5.4.zip",
     "notas": [
-      "Comprobantes a pantalla completa con zoom: pellizca con dos dedos o toca dos veces para acercar",
-      "Las ventanas ahora ocupan toda la pantalla del teléfono, con los botones siempre abajo",
-      "Egresos de banco: elige si fue pago móvil o transferencia; la comisión del pago móvil queda como un egreso aparte"
+      "Nueva sección Tarjetas en Cuentas: registra tus tarjetas de débito y crédito con solo los últimos 4 dígitos",
+      "La tarjeta de crédito lleva su propia deuda (no sale del banco hasta que la pagas) y tiene botón Pagar",
+      "Al registrar un egreso de banco eliges pago móvil, transferencia, tarjeta de débito o de crédito",
+      "Colombia: métodos y redes de tarjeta propios del país (sin pago móvil)"
     ]
   }
 }
