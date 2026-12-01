@@ -1,27 +1,11 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "fecha": "2026-11-29",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "fecha": "2026-11-30",
   "apk": "https://github.com/doratarealtytesoro/mis-finanzas/releases/latest/download/MisFinanzas.apk",
   "notas": [
-    "Avisos más confiables: la app revisa versiones y anuncios cada 15 minutos aunque esté cerrada",
-    "Botón Probar notificaciones en Ajustes, con el estado del permiso y de la hora exacta",
-    "Pendientes con día estimado: te avisa ese día a la hora que elijas",
-    "Aviso cuando se te está acabando el dinero disponible",
-    "Nueva tarjeta Dinero disponible (sin fondos ni lo apartado) y aviso si no alcanza para el presupuesto",
-    "Diezmo automático de cada ingreso (se puede desactivar en Ajustes) y pendientes por pagar que se apartan del disponible",
-    "Cuentas es la primera pestaña y las notificaciones borradas ya no vuelven a aparecer"
-  ],
-  "web": {
-    "version": "1.5.4",
-    "checksum": "89115498a9040f0a7f19ab7631a96b471e18fe1d459416e93ebea7e17cac6a39",
-    "minNativo": 6,
-    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.5.4/web-1.5.4.zip",
-    "notas": [
-      "Nueva sección Tarjetas en Cuentas: registra tus tarjetas de débito y crédito con solo los últimos 4 dígitos",
-      "La tarjeta de crédito lleva su propia deuda (no sale del banco hasta que la pagas) y tiene botón Pagar",
-      "Al registrar un egreso de banco eliges pago móvil, transferencia, tarjeta de débito o de crédito",
-      "Colombia: métodos y redes de tarjeta propios del país (sin pago móvil)"
-    ]
-  }
+    "Cuenta de Google: inicia sesión desde Ajustes → Cuenta y nube",
+    "Respaldo en tu Google Drive (con las fotos de los comprobantes) y restauración desde la nube",
+    "Respaldo automático semanal en la nube (se puede desactivar)"
+  ]
 }
