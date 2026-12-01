@@ -1,22 +1,11 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "fecha": "2026-11-30",
   "apk": "https://github.com/doratarealtytesoro/mis-finanzas/releases/latest/download/MisFinanzas.apk",
   "notas": [
-    "Cuenta de Google: inicia sesión desde Ajustes → Cuenta y nube",
-    "Respaldo en tu Google Drive (con las fotos de los comprobantes) y restauración desde la nube",
-    "Respaldo automático semanal en la nube (se puede desactivar)"
-  ],
-  "web": {
-    "version": "1.6.1",
-    "checksum": "56f149484f7e3213c211d03ba38894d56fefaaee2740b13519f3fd478f3682a1",
-    "minNativo": 7,
-    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.6.1/web-1.6.1.zip",
-    "notas": [
-      "Grupo familiar: crea tu grupo en Ajustes y lleva las finanzas de la casa junto con tu familia",
-      "Invita con un código por WhatsApp y elige el permiso de cada uno (ve y registra todo, o hijo que registra o solo ve)",
-      "Los datos viajan cifrados (ni Google puede leerlos) y la app sigue funcionando sin internet"
-    ]
-  }
+    "Grupo familiar: invita mostrando un QR en tu teléfono o enviando el código por WhatsApp",
+    "Unirse es más fácil: botón Escanear QR (usa el lector de Google, sin pedir permiso de cámara)",
+    "Incluye todo lo de la 1.6.1: grupo familiar con datos cifrados, permisos por persona y sincronización sin perder el uso sin internet"
+  ]
 }
