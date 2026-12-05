@@ -9,14 +9,14 @@
     "Incluye todo lo de la 1.6.1: grupo familiar con datos cifrados, permisos por persona y sincronización sin perder el uso sin internet"
   ],
   "web": {
-    "version": "1.7.1",
-    "checksum": "686b3704970a7f44baef7e15484949e8a2d9fb0abb7b53657ae8a22adfff7f6c",
+    "version": "1.7.2",
+    "checksum": "7cb6c518e8612a5f1079aca043696f343244f9916df4c56736d334f9bad0ee55",
     "minNativo": 8,
-    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.7.1/web-1.7.1.zip",
+    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.7.2/web-1.7.2.zip",
     "notas": [
-      "Grupo familiar: las capturas de los gastos ahora también se comparten (cifradas) con tu familia",
-      "Si abres un comprobante que registró otra persona y aún no llegó, se descarga en ese momento",
-      "Las capturas que ya tenías se suben solas, poco a poco, al sincronizar"
+      "Transferencias entre cuentas: ahora puedes adjuntar la captura del comprobante, igual que en ingresos y egresos",
+      "En el grupo familiar las capturas de las transferencias también se comparten (cifradas)",
+      "Corrección: restaurar un respaldo dentro del grupo ya no borra los comprobantes de los demás"
     ]
   }
 }
