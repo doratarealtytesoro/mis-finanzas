@@ -1,11 +1,22 @@
 {
   "versionCode": 8,
   "versionName": "1.7",
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-05",
   "apk": "https://github.com/doratarealtytesoro/mis-finanzas/releases/latest/download/MisFinanzas.apk",
   "notas": [
     "Grupo familiar: invita mostrando un QR en tu teléfono o enviando el código por WhatsApp",
     "Unirse es más fácil: botón Escanear QR (usa el lector de Google, sin pedir permiso de cámara)",
     "Incluye todo lo de la 1.6.1: grupo familiar con datos cifrados, permisos por persona y sincronización sin perder el uso sin internet"
-  ]
+  ],
+  "web": {
+    "version": "1.7.1",
+    "checksum": "686b3704970a7f44baef7e15484949e8a2d9fb0abb7b53657ae8a22adfff7f6c",
+    "minNativo": 8,
+    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.7.1/web-1.7.1.zip",
+    "notas": [
+      "Grupo familiar: las capturas de los gastos ahora también se comparten (cifradas) con tu familia",
+      "Si abres un comprobante que registró otra persona y aún no llegó, se descarga en ese momento",
+      "Las capturas que ya tenías se suben solas, poco a poco, al sincronizar"
+    ]
+  }
 }
