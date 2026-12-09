@@ -1,7 +1,7 @@
 {
   "versionCode": 8,
   "versionName": "1.7",
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "apk": "https://github.com/doratarealtytesoro/mis-finanzas/releases/latest/download/MisFinanzas.apk",
   "notas": [
     "Grupo familiar: invita mostrando un QR en tu teléfono o enviando el código por WhatsApp",
@@ -9,15 +9,14 @@
     "Incluye todo lo de la 1.6.1: grupo familiar con datos cifrados, permisos por persona y sincronización sin perder el uso sin internet"
   ],
   "web": {
-    "version": "1.7.4",
-    "checksum": "3551b31b5b58c270c5dd4c96e753ef254ce6a6d0a940d9ef3a053c6d3fa193ee",
+    "version": "1.7.5",
+    "checksum": "1fe575c84c3a89e5b886f67a7b47af3f462219e52d69d900c556faf143c77482",
     "minNativo": 8,
-    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.7.4/web-1.7.4.zip",
+    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.7.5/web-1.7.5.zip",
     "notas": [
-      "Montos en formato venezolano (1.500,50) con teclado numérico y puntos de miles automáticos",
-      "Recorte de la foto del comprobante: lleva las esquinas a las puntas del papel y queda derecho",
-      "Grupo familiar: elige de quién es cada cuenta y el filtro Ver muestra lo de cada dueño",
-      "Las actualizaciones ya no se instalan solas: te avisa y se instala cuando tocas Actualizar"
+      "Los campos de montos abren el teclado de solo números",
+      "Logo del encabezado sin fondo oscuro (se ve bien en el tema claro)",
+      "Balance del mes delineado en rojo"
     ]
   }
 }
