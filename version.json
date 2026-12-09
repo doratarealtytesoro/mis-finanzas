@@ -1,22 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "fecha": "2026-12-09",
   "apk": "https://github.com/doratarealtytesoro/mis-finanzas/releases/latest/download/MisFinanzas.apk",
   "notas": [
-    "Grupo familiar: invita mostrando un QR en tu teléfono o enviando el código por WhatsApp",
-    "Unirse es más fácil: botón Escanear QR (usa el lector de Google, sin pedir permiso de cámara)",
-    "Incluye todo lo de la 1.6.1: grupo familiar con datos cifrados, permisos por persona y sincronización sin perder el uso sin internet"
-  ],
-  "web": {
-    "version": "1.7.5",
-    "checksum": "1fe575c84c3a89e5b886f67a7b47af3f462219e52d69d900c556faf143c77482",
-    "minNativo": 8,
-    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.7.5/web-1.7.5.zip",
-    "notas": [
-      "Los campos de montos abren el teclado de solo números",
-      "Logo del encabezado sin fondo oscuro (se ve bien en el tema claro)",
-      "Balance del mes delineado en rojo"
-    ]
-  }
+    "Widget de pantalla de inicio: tu dinero disponible y el balance del mes a la vista",
+    "Resumen en la isla de la cámara (HyperIsland) con las actualizaciones en vivo de Android 16",
+    "Incluye todo lo de las versiones 1.7.1 a 1.7.5 y el logo del encabezado corregido"
+  ]
 }
