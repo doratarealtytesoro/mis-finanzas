@@ -9,15 +9,12 @@
     "Incluye todo lo de las versiones 1.7.1 a 1.7.5 y el logo del encabezado corregido"
   ],
   "web": {
-    "version": "1.8.1",
-    "checksum": "b827e6eb9f4102645995a7a88f89cc15eb8e09f208c91c8d563e5084f8c7e2ca",
+    "version": "1.8.2",
+    "checksum": "657d0ff97f14636c891d9ea5e5cf0db98c7d2fc539dd5fe622964d7556a1bb61",
     "minNativo": 9,
-    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.8.1/web-1.8.1.zip",
+    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.8.2/web-1.8.2.zip",
     "notas": [
-      "Recorte de fotos más rápido, con aro de progreso",
-      "El gesto atrás cierra la ventana abierta y pregunta antes de perder lo que escribiste",
-      "Ver la foto en grande antes de guardar; presupuesto con los gastos del mes de cada categoría",
-      "Lupa para buscar movimientos por nombre, monto, categoría o cuenta"
+      "Las tasas del dólar se comparten en el grupo familiar: la que pongas en un teléfono (o en la PC) llega a los demás."
     ]
   }
 }
