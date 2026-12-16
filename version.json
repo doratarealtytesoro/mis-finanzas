@@ -1,11 +1,23 @@
 {
   "versionCode": 9,
   "versionName": "1.8",
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-16",
   "apk": "https://github.com/doratarealtytesoro/mis-finanzas/releases/latest/download/MisFinanzas.apk",
   "notas": [
     "Widget de pantalla de inicio: tu dinero disponible y el balance del mes a la vista",
     "Resumen en la isla de la cámara (HyperIsland) con las actualizaciones en vivo de Android 16",
     "Incluye todo lo de las versiones 1.7.1 a 1.7.5 y el logo del encabezado corregido"
-  ]
+  ],
+  "web": {
+    "version": "1.8.1",
+    "checksum": "b827e6eb9f4102645995a7a88f89cc15eb8e09f208c91c8d563e5084f8c7e2ca",
+    "minNativo": 9,
+    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.8.1/web-1.8.1.zip",
+    "notas": [
+      "Recorte de fotos más rápido, con aro de progreso",
+      "El gesto atrás cierra la ventana abierta y pregunta antes de perder lo que escribiste",
+      "Ver la foto en grande antes de guardar; presupuesto con los gastos del mes de cada categoría",
+      "Lupa para buscar movimientos por nombre, monto, categoría o cuenta"
+    ]
+  }
 }
