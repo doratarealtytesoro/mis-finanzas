@@ -9,12 +9,12 @@
     "Incluye todo lo de las versiones 1.7.1 a 1.7.5 y el logo del encabezado corregido"
   ],
   "web": {
-    "version": "1.8.2",
-    "checksum": "657d0ff97f14636c891d9ea5e5cf0db98c7d2fc539dd5fe622964d7556a1bb61",
+    "version": "1.8.3",
+    "checksum": "9eb8dca561c94497f6ae7723f9f3113414e605665137794505db1a7748cd59ae",
     "minNativo": 9,
-    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.8.2/web-1.8.2.zip",
+    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.8.3/web-1.8.3.zip",
     "notas": [
-      "Las tasas del dólar se comparten en el grupo familiar: la que pongas en un teléfono (o en la PC) llega a los demás."
+      "Las categorías repetidas en el grupo familiar se juntan solas: lo que tenía la copia pasa a la original."
     ]
   }
 }
