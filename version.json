@@ -1,7 +1,7 @@
 {
   "versionCode": 9,
   "versionName": "1.8",
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "apk": "https://github.com/doratarealtytesoro/mis-finanzas/releases/latest/download/MisFinanzas.apk",
   "notas": [
     "Widget de pantalla de inicio: tu dinero disponible y el balance del mes a la vista",
@@ -9,12 +9,12 @@
     "Incluye todo lo de las versiones 1.7.1 a 1.7.5 y el logo del encabezado corregido"
   ],
   "web": {
-    "version": "1.8.3",
-    "checksum": "9eb8dca561c94497f6ae7723f9f3113414e605665137794505db1a7748cd59ae",
+    "version": "1.8.4",
+    "checksum": "52823baadd7694706cf1cc5fb27ad91966853dbd0e0db223592476b3b182ab86",
     "minNativo": 9,
-    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.8.3/web-1.8.3.zip",
+    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.8.4/web-1.8.4.zip",
     "notas": [
-      "Las categorías repetidas en el grupo familiar se juntan solas: lo que tenía la copia pasa a la original."
+      "Leer comprobantes con IA (Gemini): toma la foto, toca 'Leer con IA' y se llenan el monto, la fecha, la cuenta, la categoría y la descripción. Pon tu clave en Ajustes."
     ]
   }
 }
