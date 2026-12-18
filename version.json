@@ -1,13 +1,12 @@
 {
-  "versionCode": 11,
-  "versionName": "1.9.1",
-  "fecha": "2026-12-17",
+  "versionCode": 12,
+  "versionName": "1.9.2",
+  "fecha": "2026-12-18",
   "apk": "https://github.com/doratarealtytesoro/mis-finanzas/releases/latest/download/MisFinanzas.apk",
   "notas": [
-    "Arreglado: Dictar y Escribir del widget y de la isla ya no cierran la app",
-    "Ventana flotante para registrar con IA sin abrir la app: dicta o escribe, revisa la tarjeta y guarda",
-    "Widget nuevo: aro de gastos por categoría, barras de ingresos y egresos y todas tus cuentas con su icono y su dueño",
-    "Burbuja de un toque (opcional, en Ajustes): tu disponible arriba y, al tocarla, el resumen con tus cuentas y los botones Dictar y Escribir",
-    "Notificación más sencilla: tu disponible y cada cuenta con su icono y su valor en dólares"
+    "Burbuja con micrófono y lápiz: dicta o escribe un movimiento con un solo toque",
+    "La ventana para escribir con IA ya no queda tapada por el teclado",
+    "Los botones de Movimientos, Cuentas, Categorías, Tasas y Presupuesto cubren todo el ancho de la pantalla",
+    "Isla más sencilla: solo tu disponible; tócala para ver más detalles"
   ]
 }
