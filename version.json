@@ -1,20 +1,12 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "fecha": "2026-12-17",
   "apk": "https://github.com/doratarealtytesoro/mis-finanzas/releases/latest/download/MisFinanzas.apk",
   "notas": [
-    "Widget de pantalla de inicio: tu dinero disponible y el balance del mes a la vista",
-    "Resumen en la isla de la cámara (HyperIsland) con las actualizaciones en vivo de Android 16",
-    "Incluye todo lo de las versiones 1.7.1 a 1.7.5 y el logo del encabezado corregido"
-  ],
-  "web": {
-    "version": "1.8.4",
-    "checksum": "52823baadd7694706cf1cc5fb27ad91966853dbd0e0db223592476b3b182ab86",
-    "minNativo": 9,
-    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.8.4/web-1.8.4.zip",
-    "notas": [
-      "Leer comprobantes con IA (Gemini): toma la foto, toca 'Leer con IA' y se llenan el monto, la fecha, la cuenta, la categoría y la descripción. Pon tu clave en Ajustes."
-    ]
-  }
+    "Registrar con IA: escribe o dicta lo que gastaste (\"ayer pagué 1.500 Bs de almuerzo por pago móvil\") y se llena el movimiento",
+    "Widget nuevo: tu disponible, ingresos y egresos del mes y en qué cuentas está tu dinero (con su dueño), con botones de IA para dictar o escribir",
+    "Isla (HyperIsland) nueva: disponible, reparto por cuenta y botones Dictar y Escribir",
+    "Incluye todo lo de las versiones 1.8.1 a 1.8.4 (tasas y categorías en el grupo, leer comprobantes con IA)"
+  ]
 }
