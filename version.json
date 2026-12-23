@@ -1,12 +1,10 @@
 {
-  "versionCode": 13,
-  "versionName": "1.10",
+  "versionCode": 14,
+  "versionName": "1.11",
   "fecha": "2026-12-23",
   "apk": "https://github.com/doratarealtytesoro/mis-finanzas/releases/latest/download/MisFinanzas.apk",
   "notas": [
-    "Modo negocio: actívalo en Ajustes y toca el logo para llevar ventas, productos, gastos y lo que te deben; a Mis Finanzas pasa solo la ganancia",
-    "El negocio se comparte con tu grupo familiar y con la PC",
-    "Registra hablando con el micrófono de Movimientos y toma ahí mismo la foto del gasto o ingreso (también desde el widget)",
-    "Arreglado el botón Editar de los pendientes, y \"Cerrar\" ahora dice lo que hace"
+    "Negocio: registra ventas, gastos, compras y cobros hablando, con el micrófono junto a Venta y Gasto",
+    "Negocio: gráficos de la ganancia por mes y de lo que más ganancia te deja"
   ]
 }
