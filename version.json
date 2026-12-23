@@ -1,12 +1,12 @@
 {
-  "versionCode": 12,
-  "versionName": "1.9.2",
-  "fecha": "2026-12-18",
+  "versionCode": 13,
+  "versionName": "1.10",
+  "fecha": "2026-12-23",
   "apk": "https://github.com/doratarealtytesoro/mis-finanzas/releases/latest/download/MisFinanzas.apk",
   "notas": [
-    "Burbuja con micrófono y lápiz: dicta o escribe un movimiento con un solo toque",
-    "La ventana para escribir con IA ya no queda tapada por el teclado",
-    "Los botones de Movimientos, Cuentas, Categorías, Tasas y Presupuesto cubren todo el ancho de la pantalla",
-    "Isla más sencilla: solo tu disponible; tócala para ver más detalles"
+    "Modo negocio: actívalo en Ajustes y toca el logo para llevar ventas, productos, gastos y lo que te deben; a Mis Finanzas pasa solo la ganancia",
+    "El negocio se comparte con tu grupo familiar y con la PC",
+    "Registra hablando con el micrófono de Movimientos y toma ahí mismo la foto del gasto o ingreso (también desde el widget)",
+    "Arreglado el botón Editar de los pendientes, y \"Cerrar\" ahora dice lo que hace"
   ]
 }
