@@ -8,14 +8,13 @@
     "Negocio: gráficos de la ganancia por mes y de lo que más ganancia te deja"
   ],
   "web": {
-    "version": "1.11.1",
-    "checksum": "36a1286f869e5e000b6920ec939e4c262403b78dca6b00134574c7b9e3ba2201",
+    "version": "1.11.2",
+    "checksum": "202418b644ed4adce1e90df51dd219d97d5bd1c3d5f391732681a1c5cf19bdf4",
     "minNativo": 14,
-    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.11.1/web-1.11.1.zip",
+    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.11.2/web-1.11.2.zip",
     "notas": [
-      "Negocio: usa tus propias cuentas (banco, efectivo o billetera) y cada producto sabe de qué negocio es",
-      "Mis Finanzas: cada cuenta separa lo personal de lo del negocio y muestra el total",
-      "Negocio: la lista completa de bancos y billeteras al crear una cuenta"
+      "Negocio: en cada ingreso o egreso eliges a qué negocio pertenece, de tu lista de ingresos de Mis Finanzas",
+      "Negocio: Venta y Gasto ahora se llaman Ingreso y Egreso"
     ]
   }
 }
