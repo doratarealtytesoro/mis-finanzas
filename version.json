@@ -1,20 +1,11 @@
 {
-  "versionCode": 14,
-  "versionName": "1.11",
-  "fecha": "2026-12-24",
+  "versionCode": 16,
+  "versionName": "1.12",
+  "fecha": "2026-12-25",
   "apk": "https://github.com/doratarealtytesoro/mis-finanzas/releases/latest/download/MisFinanzas.apk",
   "notas": [
-    "Negocio: registra ventas, gastos, compras y cobros hablando, con el micrófono junto a Venta y Gasto",
-    "Negocio: gráficos de la ganancia por mes y de lo que más ganancia te deja"
-  ],
-  "web": {
-    "version": "1.11.2",
-    "checksum": "202418b644ed4adce1e90df51dd219d97d5bd1c3d5f391732681a1c5cf19bdf4",
-    "minNativo": 14,
-    "zip": "https://github.com/doratarealtytesoro/mis-finanzas/releases/download/v1.11.2/web-1.11.2.zip",
-    "notas": [
-      "Negocio: en cada ingreso o egreso eliges a qué negocio pertenece, de tu lista de ingresos de Mis Finanzas",
-      "Negocio: Venta y Gasto ahora se llaman Ingreso y Egreso"
-    ]
-  }
+    "Isla, widget y panel: de dónde sale tu disponible, con iconos, cada banco en su moneda y su equivalente en dólares",
+    "Widget: cada gasto con su porcentaje y su monto",
+    "Ver por persona: lista con casillas en vez de botones"
+  ]
 }
